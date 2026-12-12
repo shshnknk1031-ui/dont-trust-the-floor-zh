@@ -1,21 +1,58 @@
-# 😈 Don't Trust The Floor — Cheeky HTML5 Canvas Troll Platformer
+# 😈 別相信地板（Don't Trust The Floor — 繁中重構版）
 
-A tiny, zero-dependency, Level-Devil-style troll platformer built in pure HTML5 Canvas + Web Audio API where literally everything lies to you:
+一款零相依（Zero-dependency）、純 HTML5 Canvas + Web Audio API 打造的惡搞平台跳躍遊戲。在這裡，地板會掉、旗幟會跑、方向鍵會反轉，連勝利按鈕都會閃躲你的滑鼠！
 
-- Floors drop 1 step before the flag
-- The goal flag grows legs and runs away
-- Controls secretly swap mid-level
-- A falling ceiling forces you to walk off the left edge of the screen
-- Even the "YOU WIN" button dodges your cursor 3 times
+- **線上試玩（GitHub Pages）**：https://shshnknk1031-ui.github.io/dont-trust-the-floor-zh/
+- **專題小論文**：[別相信地板_遊戲重構小論文.pdf](./別相信地板_遊戲重構小論文.pdf)
 
-## Play Now (Desktop & Mobile)
-- **Play on FocusPlay (Full 9-App & Game Suite):** https://apps.takefox.com/troll
-- **Play on GitHub Pages:** https://chmy1985012.github.io/dont-trust-the-floor/
+---
 
-## More Zero-Dependency Canvas Games & ADHD Focus Tools
-- **Echo Loop** (Co-op with your own 8-second Time Echoes): https://apps.takefox.com/echoloop
-- **Orbit Sling** (One-button gravity drift arcade): https://apps.takefox.com/orbitsling
-- **FloatNote / CozyFocus / UrgeShield / TimeBlock / DisciplineGrid:** https://apps.takefox.com/
+## ✨ v0.1 重構亮點
 
-## License
-MIT
+- **全面繁體中文化**：介面、提示台詞、死亡吐槽語錄與觸控按鈕皆為繁體中文。
+- **動作手感升級**：
+  - 支援 **土狼時間（Coyote Time, 7 幀）** 與 **跳躍緩衝（Jump Buffer, 7 幀）**
+  - **可變跳躍高度**：短按小跳、長按大跳，精準控制落點
+  - 流暢水平加減速、角色擠壓拉伸（Squash & Stretch）動畫與動態雙眼
+- **擴充至 8 大惡搞關卡**：
+  | 關卡 | 名稱 | 核心陷阱機制 |
+  | :---: | :--- | :--- |
+  | 第 1 關 | 信任危機 | 終點前地板物理墜落 ＋ 綠旗長腳逃跑 |
+  | 第 2 關 | 驚喜尖刺 | 踩上平台後才突然冒出的隱藏尖刺 |
+  | 第 3 關 | 左右為難 | 過中線後左右方向鍵偷偷反轉 |
+  | 第 4 關 | 逆向思考 | 壓頂天花板 ＋ 高牆阻擋（需往左走出畫面邊界傳送） |
+  | 第 5 關 | 隱形橋樑 | 靠近才微弱閃爍的隱形地板 ＋ 紅色假旗幟誘餌 |
+  | 第 6 關 | 彈簧陷阱 | 過強陷阱彈簧（撞天花板倒刺）與安全彈簧抉擇 |
+  | 第 7 關 | 失重空間 | 低重力太空區 ＋ 左右來回巡邏的移動尖刺 |
+  | 第 8 關 | 最終魔王 | 綜合陷阱 ＋ 連續閃躲 3 次的「恭喜全破」假按鈕 |
+- **完整周邊系統**：
+  - ⏱️ 即時通關計時器與 💀 死亡次數統計
+  - 🗺️ 選關面板（自動記錄解鎖進度，並內建「解鎖全部關卡」測試功能）
+  - 🏆 基於 `localStorage` 的本地前 5 名最佳通關紀錄排行榜
+  - 🔊 Web Audio API 即時合成音效與靜音切換
+
+---
+
+## 🎮 操作方式
+
+- **鍵盤操作**：
+  - `←` / `→` 或 `A` / `D`：左右移動
+  - `↑` / `Space` / `W`：跳躍（長按跳更高）
+  - `R`：快速重試本關
+  - `M`：切換音效靜音
+- **行動裝置**：支援螢幕下方觸控按鈕（左移、右移、跳躍、重來）。
+
+---
+
+## 📁 專案結構
+
+- `index.html`：完整遊戲主程式（HTML + CSS + Canvas 2D + Web Audio API）
+- `別相信地板_遊戲重構小論文.pdf`：本專案重構與訓練過程之專題小論文（含摘要、緒論、方法與資料、結果、討論）
+- `README.md`：專案說明文件
+
+---
+
+## 📜 授權與致謝
+
+- 改作自 [chmy1985012/dont-trust-the-floor](https://github.com/chmy1985012/dont-trust-the-floor)
+- 採用 **MIT License** 授權
